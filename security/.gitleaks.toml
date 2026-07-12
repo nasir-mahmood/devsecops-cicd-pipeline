@@ -1,0 +1,15 @@
+title = "gitleaks config"
+
+# Use the default gitleaks rule set as a baseline.
+[extend]
+useDefault = true
+
+# Allow known test fixtures to contain fake tokens.
+[allowlist]
+paths = [
+  '''app/tests/.*''',
+  '''docs/.*''',
+]
+regexes = [
+  '''EXAMPLE_TOKEN_[A-Z0-9]+''',
+]

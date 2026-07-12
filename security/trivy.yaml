@@ -1,0 +1,18 @@
+# Trivy shared config. Referenced via --config in CI.
+severity: HIGH,CRITICAL
+ignore-unfixed: true
+timeout: 5m
+
+vulnerability:
+  type: os,library
+
+secret:
+  config: security/.gitleaks.toml
+
+# Files/paths to skip during fs scan
+scan:
+  skip-dirs:
+    - .git
+    - .venv
+    - node_modules
+    - docs

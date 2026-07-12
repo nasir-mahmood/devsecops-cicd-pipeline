@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+coverage.xml
+.venv/
+venv/
+.env
+.DS_Store
+.idea/
+.vscode/
+*.sarif
