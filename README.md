@@ -1,6 +1,6 @@
 # DevSecOps CI/CD Pipeline
 
-[![CI](https://github.com/<your-username>/devsecops-cicd-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-username>/devsecops-cicd-pipeline/actions/workflows/ci.yml)
+[![CI](https://github.com/nasir-mahmood/devsecops-cicd-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/nasir-mahmood/devsecops-cicd-pipeline/actions/workflows/ci.yml)
 [![Security](https://img.shields.io/badge/security-Trivy%20%7C%20Gitleaks%20%7C%20tfsec-critical)](.github/workflows/ci.yml)
 [![SBOM](https://img.shields.io/badge/SBOM-Syft-blue)](https://github.com/anchore/syft)
 [![Cosign](https://img.shields.io/badge/images-cosign--signed-brightgreen)](https://github.com/sigstore/cosign)
